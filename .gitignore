@@ -1,0 +1,24 @@
+# 공통
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+
+# env(실비밀은 커밋 금지)
+.env
+.env.*
+!.env.example
+
+# backend (Gradle/Spring)
+backend/.gradle/
+backend/build/
+backend/out/
+
+# frontend (Next.js)
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+
+# IDE
+.vscode/
+/front/
